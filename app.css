@@ -1,0 +1,26 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    overflow: hidden;
+    background: #0F1115;
+}
+
+#out {
+    position: fixed;
+    inset: env(safe-area-inset-top) 0 env(safe-area-inset-bottom) 0;
+}
+
+.splash {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font: bold 28px system-ui, sans-serif;
+    color: #F2F4F7;
+}
+
+.splash span {
+    color: #C8F031;
+}
